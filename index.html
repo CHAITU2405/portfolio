@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@300;400;500;700;800&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=12" />
 </head>
 <body>
 
@@ -37,10 +37,9 @@
     <!-- ============ HERO ============ -->
     <section class="hero">
       <p class="hero__intro">
-        A diploma kid turned CSE undergrad, fueled by late-night chai
+        A diploma kid turned CSE undergrad, fueled by late-night coffee
         <span class="chip"><span class="chip__icon">☕</span><b id="chaiCount">2</b> today</span>
-        and a LeetCode rank of
-        <span class="chip"><span class="chip__icon">⚡</span><b>1,652</b></span>,
+        and an enthusiasm for tech,
         I build AI agents that actually <em>do the work</em>.
       </p>
 
@@ -122,29 +121,29 @@
       <!-- Project 03 -->
       <article class="project">
         <div class="project__info">
-          <h3 class="project__title">AI Voice Assistant <span class="tag tag--hot">VOICE AI</span></h3>
-          <p class="project__desc">Answers were buried in PDFs spread across SharePoint. I built a phone assistant that verifies callers with a PIN, searches internal documents with Gemini, and speaks back a context-aware answer.</p>
+          <h3 class="project__title">AI Receptionist <span class="tag tag--hot">VOICE AI</span></h3>
+          <p class="project__desc">Clinics miss calls, and missed calls are missed patients. I built a voice receptionist that talks to callers naturally and books appointments straight into the calendar.</p>
         </div>
         <div class="project__visual">
           <div class="mock mock--voice">
             <div class="vc-phone">
               <span class="vc-label">Incoming call</span>
-              <span class="vc-name">Docs Assistant</span>
+              <span class="vc-name">Front Desk AI</span>
               <span class="vc-time" id="callTime">00:00</span>
               <div class="vc-wave">
                 <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
               </div>
-              <span class="vc-say">“Per the policy PDF, section 4.2…”</span>
+              <span class="vc-say">“Booked you for Tuesday, 4:30 PM.”</span>
             </div>
             <div class="vc-flow">
-              <span>Vapi</span><b>→</b><span>n8n</span><b>→</b><span>SharePoint</span><b>→</b><span>Gemini</span>
+              <span>Vapi</span><b>→</b><span>n8n</span><b>→</b><span>Calendar</span><b>→</b><span>Airtable</span>
             </div>
-            <div class="badge"><strong>PIN-secured</strong><span>answers from your docs by phone</span></div>
+            <div class="badge"><strong>24 / 7</strong><span>phone booking, zero hold time</span></div>
           </div>
         </div>
         <div class="project__meta">
           <span class="project__num">(03)</span>
-          <div class="tags"><span>Vapi</span><span>n8n</span><span>Google Gemini</span><span>SharePoint</span><span>Google Sheets</span></div>
+          <div class="tags"><span>n8n</span><span>Vapi</span><span>Airtable</span><span>Calendar API</span><span>Webhooks</span></div>
         </div>
       </article>
 
@@ -261,7 +260,7 @@
     <!-- ============ STORY ============ -->
     <section id="story" class="story">
       <div class="story__text">
-        <p class="scrub">I’m Chaitanya, a B.Tech CSE student at Gayatri Vidya Parishad in Visakhapatnam with an 8.66 CGPA. I took the long road in: a diploma in Computer Engineering first, where I led my mini-project team and shipped real web projects at VBS Solutions before most of my friends had written a for-loop.</p>
+        <p class="scrub">I’m Chaitanya, a B.Tech CSE student at Gayatri Vidya Parishad in Visakhapatnam with an 8.74 CGPA. I took the long road in: a diploma in Computer Engineering first, where I led my mini-project team and shipped real web projects at VBS Solutions before most of my friends had written a for-loop.</p>
         <p class="scrub">Today I’m an SDE intern at BrainyMed, building voice AI and webhook automations. Outside work I run events as Secretary of Novus Club, from 24-hour hackathons to a FIDE-rated chess tournament, because building things is better with people around.</p>
       </div>
       <div class="story__portrait">
@@ -275,7 +274,7 @@
     </section>
 
     <section class="stats">
-      <div class="stat"><span class="mono-num" data-count="8.66" data-decimals="2">0</span><span>B.Tech CGPA</span></div>
+      <div class="stat"><span class="mono-num" data-count="8.74" data-decimals="2">0</span><span>B.Tech CGPA</span></div>
       <div class="stat"><span class="mono-num" data-count="6" data-suffix="×">0</span><span>Hackathon, Code-a-thon &amp; Ideathon wins</span></div>
       <div class="stat"><span class="mono-num" data-count="4">0</span><span>Internships &amp; roles</span></div>
       <div class="stat"><span class="mono-num" data-count="7">0</span><span>Certifications earned</span></div>
@@ -363,7 +362,7 @@
         <div class="edu">
           <strong>B.Tech, Computer Science</strong>
           <span>Gayatri Vidya Parishad College for Degree &amp; PG Courses · Rishikonda</span>
-          <em>CGPA 8.66</em>
+          <em>CGPA 8.74</em>
         </div>
         <div class="edu">
           <strong>Diploma, Computer Engineering</strong>
@@ -402,7 +401,7 @@
   </main>
 
   <footer class="footer">
-    <p class="footer__copy">© <span id="year">2026</span> Chaitanya Pati. Powered by chai and the love for building.</p>
+    <p class="footer__copy">© <span id="year">2026</span> Chaitanya Pati. Powered by coffee and the love for building.</p>
     <div class="footer__bar">
       <span>VISAKHAPATNAM · <span id="footTime">--:--</span></span>
       <nav>
@@ -425,6 +424,6 @@
     <em class="role-pop__hint">click to expand</em>
   </div>
 
-  <script src="script.js?v=10"></script>
+  <script src="script.js?v=12"></script>
 </body>
 </html>
